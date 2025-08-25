@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Volunteer / Intake – Finding H.O.P.E.</title>
+<link rel="stylesheet" href="assets/styles.css" />
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<header>
+  <nav>
+    <a class="logo" href="index.html"><span data-org>Finding H.O.P.E. Children’s Home</span></a>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="mission.html">Mission & Vision</a>
+      <a href="programs.html">Programs & Services</a>
+      <a href="facility.html">Facility & Safety</a>
+      <a href="budget.html">Budget & Funding</a>
+      <a href="donate.html" class="button" style="background:var(--turquoise)" data-donate>Donate</a>
+      <a href="spanish.html">Spanish Services</a>
+      <a href="partners.html">Partners</a>
+      <a href="leadership.html">Leadership</a>
+      <a href="documents.html">Public Documents</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+</header>
+<section>
+  <h1>Volunteer / Intake</h1>
+  <p>Complete the form below and our team will contact you. (Netlify Forms enabled.)</p>
+  <form name="volunteer-intake" method="POST" data-netlify="true" class="card" style="background:white">
+    <input type="hidden" name="form-name" value="volunteer-intake">
+    <label>Full Name<br><input name="name" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #ddd"></label><br><br>
+    <label>Email<br><input name="email" type="email" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #ddd"></label><br><br>
+    <label>Phone<br><input name="phone" style="width:100%;padding:10px;border-radius:8px;border:1px solid #ddd"></label><br><br>
+    <label>I am interested in:<br>
+      <select name="interest" style="width:100%;padding:10px;border-radius:8px;border:1px solid #ddd">
+        <option>Volunteering</option>
+        <option>Donating goods</option>
+        <option>Intake / Program services</option>
+        <option>Other</option>
+      </select>
+    </label><br><br>
+    <label>Message<br><textarea name="message" rows="6" style="width:100%;padding:10px;border-radius:8px;border:1px solid #ddd"></textarea></label><br><br>
+    <button type="submit" class="button" style="background:var(--teal);color:white">Submit</button>
+  </form>
+</section>
+<footer><div class="wrap">
+  <div><h3 data-org>Finding H.O.P.E. Children’s Home</h3><p data-tagline>Healing, Overcoming, Persevering, and Empowering</p></div>
+</div></footer>
+</body>
+</html>
